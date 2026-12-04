@@ -1,0 +1,1692 @@
+<!DOCTYPE html>
+<html lang="vi-VN" data-title-loader="Văn Tiến Khánh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Góc nhỏ cá nhân của Văn Tiến Khánh — Trẻ trung, năng động, âm nhạc và kết nối bạn bè.">
+  <meta name="author" content="Văn Tiến Khánh">
+  <meta name="theme-color" content="#f4f8ff">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Văn Tiến Khánh — Trang Cá Nhân">
+  <meta property="og:description" content="Xin chào! Ghé thăm góc nhỏ cá nhân của Văn Tiến Khánh.">
+  <title>Văn Tiến Khánh — Trang Cá Nhân</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Remix Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.min.css" rel="stylesheet">
+
+  <!-- CSS Libraries -->
+  <link rel="stylesheet" href="./assets/css/fuiToast.min.css">
+  <link rel="stylesheet" href="./assets/css/fancybox.css">
+
+  <style>
+    :root {
+      --bg: #f4f8ff;
+      --ink: #0f172a;
+      --ink-soft: #334155;
+      --muted: #64748b;
+      --blue: #2563eb;
+      --sky: #0ea5e9;
+      --indigo: #4f46e5;
+      --line: rgba(15, 23, 42, 0.08);
+      --line-hover: rgba(37, 99, 235, 0.32);
+      --font-display: 'Outfit', sans-serif;
+      --font-body: 'Plus Jakarta Sans', sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+      --ease: cubic-bezier(0.16, 1, 0.3, 1);
+      --spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg);
+    }
+
+    body {
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(ellipse 70% 55% at 78% 14%, rgba(56, 189, 248, 0.17), transparent 65%),
+        radial-gradient(ellipse 60% 50% at 14% 48%, rgba(99, 102, 241, 0.1), transparent 65%),
+        radial-gradient(ellipse 65% 50% at 82% 88%, rgba(14, 165, 233, 0.13), transparent 65%);
+      background-attachment: fixed;
+      color: var(--ink);
+      font-family: var(--font-body);
+      line-height: 1.65;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    ::selection {
+      background: var(--blue);
+      color: #ffffff;
+    }
+
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(37, 99, 235, 0.24);
+      border-radius: 99px;
+    }
+    ::-webkit-scrollbar-thumb:hover { background: var(--blue); }
+
+    /* ==== Floating Frosted-White Pill Navbar ==== */
+    .youth-header {
+      position: fixed;
+      top: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(1140px, calc(100% - 2rem));
+      z-index: 90;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.62rem 0.8rem 0.62rem 1.2rem;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.8);
+      backdrop-filter: blur(22px) saturate(160%);
+      -webkit-backdrop-filter: blur(22px) saturate(160%);
+      border: 1px solid rgba(255, 255, 255, 0.95);
+      box-shadow: 0 12px 32px -12px rgba(15, 23, 42, 0.08);
+    }
+
+    .brand-mark {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      text-decoration: none;
+      color: var(--ink);
+    }
+
+    .brand-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--blue), var(--sky));
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.16);
+    }
+
+    .logo-text {
+      font-family: var(--font-display);
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .chapter-nav {
+      display: flex;
+      align-items: center;
+      gap: 0.28rem;
+    }
+
+    .chapter-link {
+      padding: 0.42rem 0.95rem;
+      border-radius: 99px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--muted);
+      text-decoration: none;
+      transition: all 0.25s var(--ease);
+    }
+
+    .chapter-link:hover {
+      color: var(--ink);
+      background: rgba(15, 23, 42, 0.04);
+    }
+
+    .chapter-link.active {
+      color: var(--blue);
+      background: rgba(37, 99, 235, 0.1);
+    }
+
+    .header-meta {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .clock-chip {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      font-weight: 500;
+      color: var(--muted);
+      padding: 0.38rem 0.75rem;
+      border-radius: 99px;
+      background: rgba(15, 23, 42, 0.045);
+    }
+
+    .nav-audio-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.42rem 0.9rem;
+      border-radius: 99px;
+      border: 1px solid rgba(37, 99, 235, 0.18);
+      background: rgba(37, 99, 235, 0.07);
+      color: var(--blue);
+      font-family: var(--font-body);
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.25s var(--spring);
+    }
+
+    .nav-audio-btn:hover {
+      transform: translateY(-1px) scale(1.03);
+      background: var(--blue);
+      color: #ffffff;
+    }
+
+    .eq-mini {
+      display: inline-flex;
+      align-items: flex-end;
+      gap: 2px;
+      height: 12px;
+    }
+
+    .eq-mini i {
+      display: block;
+      width: 2px;
+      height: 4px;
+      border-radius: 2px;
+      background: currentColor;
+    }
+
+    .nav-audio-btn.playing .eq-mini i {
+      animation: eqBounce 0.75s ease-in-out infinite alternate;
+    }
+    .nav-audio-btn.playing .eq-mini i:nth-child(2) { animation-delay: 0.18s; }
+    .nav-audio-btn.playing .eq-mini i:nth-child(3) { animation-delay: 0.36s; }
+
+    @keyframes eqBounce {
+      from { height: 3px; }
+      to   { height: 12px; }
+    }
+
+    @media (max-width: 860px) {
+      .chapter-nav { display: none; }
+      .hide-sm { display: none; }
+    }
+
+    /* ==== Main Container ==== */
+    .spatial-main {
+      position: relative;
+      z-index: 2;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    /* ==== Shared Badges & Typography ==== */
+    .hello-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.4rem 0.95rem;
+      border-radius: 99px;
+      background: rgba(255, 255, 255, 0.9);
+      border: 1px solid rgba(37, 99, 235, 0.16);
+      box-shadow: 0 8px 20px -8px rgba(37, 99, 235, 0.14);
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--blue);
+      margin-bottom: 1.2rem;
+    }
+
+    .hello-pill i {
+      font-size: 0.95rem;
+      color: var(--sky);
+    }
+
+    .youth-heading {
+      font-family: var(--font-display);
+      font-size: clamp(1.75rem, 3vw, 2.35rem);
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -0.025em;
+      color: var(--ink);
+      margin-bottom: 0.65rem;
+    }
+
+    .youth-heading span {
+      background: linear-gradient(120deg, var(--blue), var(--sky));
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    /* ============================================================
+       SECTION 01: HERO + 3D SPATIAL PERSONAL PASS & VINYL DOCK
+       ============================================================ */
+    .hero-section {
+      min-height: 94vh;
+      padding: 7.5rem 0 4rem;
+      display: grid;
+      grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+      align-items: center;
+      gap: 3rem;
+    }
+
+    .profile-name {
+      font-family: var(--font-display);
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      margin-bottom: 1.15rem;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .ed-name-top {
+      font-size: clamp(1.35rem, 2.2vw, 1.8rem);
+      font-weight: 600;
+      color: var(--ink-soft);
+      margin-bottom: 0.12rem;
+    }
+
+    .ed-name-bottom {
+      font-size: clamp(2.75rem, 5.2vw, 4.2rem);
+      font-weight: 800;
+      background: linear-gradient(125deg, #0f172a 0%, var(--blue) 55%, var(--sky) 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .profile-bio {
+      font-size: 1.02rem;
+      line-height: 1.75;
+      color: var(--ink-soft);
+      max-width: 46ch;
+      margin-bottom: 1.4rem;
+    }
+
+    .vibe-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1.9rem;
+    }
+
+    .vibe-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.38rem;
+      padding: 0.4rem 0.9rem;
+      border-radius: 99px;
+      background: rgba(255, 255, 255, 0.85);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--ink-soft);
+      box-shadow: 0 4px 12px -4px rgba(15, 23, 42, 0.05);
+      transition: transform 0.25s var(--spring), border-color 0.25s ease;
+    }
+
+    .vibe-tag i {
+      color: var(--blue);
+      font-size: 0.92rem;
+    }
+
+    .vibe-tag:hover {
+      transform: translateY(-2px);
+      border-color: var(--line-hover);
+      color: var(--blue);
+    }
+
+    .hero-cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.8rem;
+    }
+
+    .btn-primary-youth {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.85rem 1.6rem;
+      border-radius: 99px;
+      font-family: var(--font-body);
+      font-size: 0.9rem;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      background: linear-gradient(135deg, var(--blue), var(--sky));
+      color: #ffffff;
+      border: none;
+      box-shadow:
+        0 4px 0 #1d4ed8,
+        0 14px 28px -8px rgba(37, 99, 235, 0.45);
+      transition: transform 0.22s var(--spring), box-shadow 0.22s ease;
+    }
+
+    .btn-primary-youth:hover {
+      transform: translateY(-2px);
+      box-shadow:
+        0 6px 0 #1d4ed8,
+        0 18px 34px -8px rgba(37, 99, 235, 0.52);
+    }
+
+    .btn-primary-youth:active {
+      transform: translateY(2px);
+      box-shadow:
+        0 2px 0 #1d4ed8,
+        0 8px 16px -6px rgba(37, 99, 235, 0.4);
+    }
+
+    .btn-glass-youth {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.85rem 1.5rem;
+      border-radius: 99px;
+      font-family: var(--font-body);
+      font-size: 0.9rem;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      background: #ffffff;
+      color: var(--ink);
+      border: 1px solid rgba(15, 23, 42, 0.1);
+      box-shadow:
+        0 4px 0 rgba(15, 23, 42, 0.08),
+        0 10px 22px -10px rgba(15, 23, 42, 0.12);
+      transition: transform 0.22s var(--spring), border-color 0.22s ease, color 0.22s ease;
+    }
+
+    .btn-glass-youth:hover {
+      transform: translateY(-2px);
+      border-color: var(--line-hover);
+      color: var(--blue);
+    }
+
+    /* ==== Hero Right: True 3D Interactive Personal ID Pass & Vinyl Stage ==== */
+    .hero-3d-stage {
+      perspective: 1200px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      padding: 1rem 0;
+    }
+
+    /* Soft ambient glow behind the 3D Pass */
+    .stage-glow {
+      position: absolute;
+      width: 82%;
+      height: 82%;
+      border-radius: 40px;
+      background: linear-gradient(135deg, rgba(37, 99, 235, 0.2), rgba(14, 165, 233, 0.18), rgba(99, 102, 241, 0.14));
+      filter: blur(42px);
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .id-card-3d {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      max-width: 410px;
+      border-radius: 30px;
+      padding: 1.65rem 1.65rem 1.55rem;
+      background:
+        linear-gradient(155deg, rgba(255, 255, 255, 0.96) 0%, rgba(241, 247, 255, 0.92) 55%, rgba(228, 240, 255, 0.94) 100%);
+      border: 1.5px solid #ffffff;
+      box-shadow:
+        0 2px 0 rgba(255, 255, 255, 0.95) inset,
+        0 8px 0 rgba(203, 221, 248, 0.85),
+        0 34px 64px -18px rgba(30, 58, 138, 0.22),
+        0 12px 24px -10px rgba(37, 99, 235, 0.12);
+      transform-style: preserve-3d;
+      transform: rotateX(var(--rx, 4deg)) rotateY(var(--ry, -6deg));
+      transition: transform 0.18s ease-out;
+      will-change: transform;
+    }
+
+    /* Specular Holographic Light Sheen on 3D Card */
+    .id-card-3d::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: 30px;
+      background: radial-gradient(
+        circle 260px at var(--gx, 30%) var(--gy, 25%),
+        rgba(255, 255, 255, 0.78),
+        rgba(56, 189, 248, 0.1) 45%,
+        transparent 72%
+      );
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    /* Top Pass Slot & Header */
+    .pass-slot {
+      width: 54px;
+      height: 7px;
+      border-radius: 99px;
+      background: rgba(15, 23, 42, 0.09);
+      box-shadow: inset 0 1.5px 3px rgba(15, 23, 42, 0.16);
+      margin: 0 auto 1.15rem;
+      transform: translateZ(16px);
+    }
+
+    .pass-top-row {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 1.35rem;
+      transform: translateZ(24px);
+    }
+
+    .pass-badge {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--blue);
+      background: rgba(37, 99, 235, 0.09);
+      padding: 0.3rem 0.7rem;
+      border-radius: 99px;
+    }
+
+    .pass-status {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--ink-soft);
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #10b981;
+      box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.2);
+    }
+
+    /* Center Profile Identity inside 3D Pass */
+    .pass-identity {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      gap: 1.05rem;
+      margin-bottom: 1.3rem;
+      transform: translateZ(34px);
+    }
+
+    /* Clean Empty 3D Pearl-Ring Avatar Frame (User adds photo later) */
+    .avatar-bubble {
+      position: relative;
+      width: 74px;
+      height: 74px;
+      flex: none;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(145deg, #ffffff 0%, #e4efff 100%);
+      border: 2.5px solid #ffffff;
+      box-shadow:
+        0 10px 22px -8px rgba(37, 99, 235, 0.28),
+        inset 0 2px 5px rgba(255, 255, 255, 0.95);
+    }
+
+    .avatar-bubble::before {
+      content: '';
+      position: absolute;
+      inset: -4px;
+      border-radius: 50%;
+      padding: 2px;
+      background: linear-gradient(135deg, var(--blue), var(--sky), #a5b4fc);
+      -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      opacity: 0.8;
+    }
+
+    .avatar-bubble::after {
+      content: '';
+      position: absolute;
+      inset: 9px;
+      border-radius: 50%;
+      border: 1.5px dashed rgba(37, 99, 235, 0.22);
+    }
+
+    .avatar-img {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .avatar-img:not([src]),
+    .avatar-img[src=""] {
+      display: none;
+    }
+
+    .pass-user-info {
+      min-width: 0;
+    }
+
+    .pass-name-row {
+      display: flex;
+      align-items: center;
+      gap: 0.38rem;
+      margin-bottom: 0.15rem;
+    }
+
+    .id-card-name-text {
+      font-family: var(--font-display);
+      font-size: 1.32rem;
+      font-weight: 800;
+      color: var(--ink);
+      letter-spacing: -0.02em;
+    }
+
+    .verified-icon {
+      color: var(--blue);
+      font-size: 1.12rem;
+    }
+
+    .pass-handle {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      color: var(--muted);
+    }
+
+    /* 3D Floating Quick-Action Chips inside Pass */
+    .pass-quick-grid {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.55rem;
+      margin-bottom: 1.15rem;
+      transform: translateZ(30px);
+    }
+
+    .pass-chip {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.22rem;
+      padding: 0.65rem 0.4rem;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.85);
+      border: 1px solid rgba(37, 99, 235, 0.1);
+      box-shadow: 0 6px 14px -6px rgba(15, 23, 42, 0.08);
+      text-decoration: none;
+      color: var(--ink);
+      font-size: 0.74rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform 0.22s var(--spring), border-color 0.2s ease, color 0.2s ease;
+    }
+
+    .pass-chip i {
+      font-size: 1.15rem;
+      color: var(--blue);
+    }
+
+    .pass-chip:hover {
+      transform: translateY(-3px);
+      border-color: var(--line-hover);
+      color: var(--blue);
+    }
+
+    /* 3D Pop-Out Vinyl Record Music Dock inside Pass (translateZ 44px!) */
+    .vinyl-dock {
+      position: relative;
+      z-index: 3;
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      padding: 0.8rem 0.95rem;
+      border-radius: 20px;
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      color: #ffffff;
+      box-shadow:
+        0 1px 0 rgba(255, 255, 255, 0.16) inset,
+        0 18px 34px -10px rgba(15, 23, 42, 0.42);
+      cursor: pointer;
+      transform: translateZ(44px);
+      transition: transform 0.25s var(--spring), box-shadow 0.25s ease;
+    }
+
+    .vinyl-dock:hover {
+      transform: translateZ(50px) scale(1.015);
+      box-shadow:
+        0 1px 0 rgba(255, 255, 255, 0.22) inset,
+        0 22px 40px -10px rgba(15, 23, 42, 0.5);
+    }
+
+    /* Realistic Grooved 3D Vinyl Record */
+    .vinyl-disc {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      flex: none;
+      position: relative;
+      background:
+        radial-gradient(circle at center, #ffffff 0 11%, #38bdf8 12% 31%, #0f172a 32% 36%, transparent 37%),
+        repeating-radial-gradient(circle at center, #111827 0 2px, #273549 2px 3.5px),
+        conic-gradient(from 40deg, #0f172a, #334155, #0f172a, #334155, #0f172a);
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.4);
+    }
+
+    .music-widget:not(.paused) .vinyl-disc {
+      animation: spinVinyl 3.6s linear infinite;
+    }
+
+    @keyframes spinVinyl {
+      to { transform: rotate(360deg); }
+    }
+
+    .vinyl-info {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .music-status {
+      font-size: 0.66rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: #38bdf8;
+      margin-bottom: 0.1rem;
+    }
+
+    .music-title {
+      font-family: var(--font-display);
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: #ffffff;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .vinyl-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .play-state-badge {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--blue), var(--sky));
+      color: #ffffff;
+      display: grid;
+      place-items: center;
+      font-size: 1rem;
+      box-shadow: 0 6px 14px -4px rgba(14, 165, 233, 0.55);
+    }
+
+    .music-widget.paused .icon-pause { display: none; }
+    .music-widget:not(.paused) .icon-play { display: none; }
+
+    .skip-link {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      background: rgba(255, 255, 255, 0.08);
+      color: #e2e8f0;
+      display: grid;
+      place-items: center;
+      font-size: 0.92rem;
+      cursor: pointer;
+      transition: all 0.22s var(--spring);
+    }
+
+    .skip-link:hover {
+      background: #ffffff;
+      color: var(--ink);
+      transform: scale(1.08);
+    }
+
+    @media (max-width: 920px) {
+      .hero-section {
+        grid-template-columns: 1fr;
+        min-height: auto;
+        padding: 7rem 0 3rem;
+        gap: 2.5rem;
+      }
+      .hero-left {
+        max-width: 560px;
+      }
+      .hero-3d-stage {
+        justify-content: flex-start;
+      }
+    }
+
+    /* ============================================================
+       SECTION 02: GÓC CÁ NHÂN — 3D SPATIAL TILT CARDS
+       ============================================================ */
+    .vibe-section {
+      padding: 4.5rem 0;
+    }
+
+    .section-head {
+      margin-bottom: 2.2rem;
+    }
+
+    .section-sub {
+      color: var(--muted);
+      font-size: 0.96rem;
+      max-width: 54ch;
+    }
+
+    .spatial-cards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.4rem;
+      perspective: 1100px;
+    }
+
+    .tilt-card-3d {
+      position: relative;
+      padding: 1.75rem 1.6rem;
+      border-radius: 26px;
+      background: linear-gradient(160deg, rgba(255, 255, 255, 0.94) 0%, rgba(244, 249, 255, 0.88) 100%);
+      border: 1.5px solid #ffffff;
+      box-shadow:
+        0 6px 0 rgba(209, 225, 249, 0.75),
+        0 20px 42px -16px rgba(15, 23, 42, 0.1);
+      transform-style: preserve-3d;
+      transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+      transition: transform 0.22s ease-out, box-shadow 0.25s ease;
+    }
+
+    .tilt-card-3d:hover {
+      box-shadow:
+        0 8px 0 rgba(191, 219, 254, 0.9),
+        0 28px 50px -16px rgba(37, 99, 235, 0.18);
+    }
+
+    /* 3D Extruded Glossy Icon Cube */
+    .cube-icon-3d {
+      width: 50px;
+      height: 50px;
+      border-radius: 16px;
+      display: grid;
+      place-items: center;
+      font-size: 1.4rem;
+      color: #ffffff;
+      background: linear-gradient(135deg, var(--blue), var(--sky));
+      box-shadow:
+        0 4px 0 #1d4ed8,
+        0 12px 22px -6px rgba(37, 99, 235, 0.42);
+      margin-bottom: 1.25rem;
+      transform: translateZ(26px);
+    }
+
+    .cube-icon-3d.sky-tone {
+      background: linear-gradient(135deg, #0284c7, #38bdf8);
+      box-shadow:
+        0 4px 0 #0369a1,
+        0 12px 22px -6px rgba(14, 165, 233, 0.42);
+    }
+
+    .cube-icon-3d.indigo-tone {
+      background: linear-gradient(135deg, #4f46e5, #3b82f6);
+      box-shadow:
+        0 4px 0 #3730a3,
+        0 12px 22px -6px rgba(79, 70, 229, 0.4);
+    }
+
+    .tilt-card-title {
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: var(--ink);
+      margin-bottom: 0.45rem;
+      transform: translateZ(18px);
+    }
+
+    .tilt-card-desc {
+      font-size: 0.9rem;
+      color: var(--ink-soft);
+      line-height: 1.65;
+      transform: translateZ(12px);
+    }
+
+    @media (max-width: 860px) {
+      .spatial-cards-grid {
+        grid-template-columns: 1fr;
+        max-width: 560px;
+      }
+    }
+
+    /* ============================================================
+       SECTION 03: KẾT NỐI MẠNG XÃ HỘI & THẺ CÁ NHÂN 3D VIETQR
+       ============================================================ */
+    .connect-section {
+      padding: 4rem 0 5rem;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: 2.8rem;
+      align-items: start;
+    }
+
+    .editorial-links-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+      margin-top: 1.4rem;
+    }
+
+    #editorial-social-list {
+      display: contents;
+    }
+
+    .editorial-link-row {
+      display: grid;
+      grid-template-columns: 44px 1fr auto 30px;
+      align-items: center;
+      gap: 0.85rem;
+      padding: 1.05rem 1.25rem;
+      border-radius: 22px;
+      background: rgba(255, 255, 255, 0.92);
+      border: 1.5px solid #ffffff;
+      box-shadow:
+        0 4px 0 rgba(209, 225, 249, 0.72),
+        0 14px 28px -14px rgba(15, 23, 42, 0.09);
+      text-decoration: none;
+      color: var(--ink);
+      cursor: pointer;
+      transition: transform 0.25s var(--spring), box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+
+    .editorial-link-row:hover {
+      transform: translateY(-3px) translateX(4px);
+      border-color: var(--line-hover);
+      box-shadow:
+        0 6px 0 rgba(191, 219, 254, 0.95),
+        0 20px 36px -14px rgba(37, 99, 235, 0.18);
+    }
+
+    .ed-row-num {
+      width: 40px;
+      height: 40px;
+      border-radius: 13px;
+      background: linear-gradient(135deg, rgba(37, 99, 235, 0.12), rgba(14, 165, 233, 0.12));
+      color: var(--blue);
+      display: grid;
+      place-items: center;
+      font-size: 1.2rem;
+      font-weight: 700;
+    }
+
+    .ed-row-title {
+      font-family: var(--font-display);
+      font-size: 1.12rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .ed-row-meta {
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+
+    .ed-row-arrow {
+      font-size: 1.2rem;
+      color: var(--blue);
+      justify-self: end;
+      transition: transform 0.25s var(--spring);
+    }
+
+    .editorial-link-row:hover .ed-row-arrow {
+      transform: translate(3px, -3px);
+    }
+
+    @media (max-width: 560px) {
+      .editorial-link-row { grid-template-columns: 40px 1fr 26px; padding: 0.95rem 1.05rem; }
+      .ed-row-meta { display: none; }
+    }
+
+    /* ==== Right Side: 3D Metallic Sky-Cobalt Vietcombank Card ==== */
+    .transfer-lead {
+      font-size: 0.94rem;
+      color: var(--ink-soft);
+      margin-bottom: 1.4rem;
+      max-width: 46ch;
+    }
+
+    .payment-grid {
+      perspective: 1100px;
+    }
+
+    .bank-card {
+      position: relative;
+      padding: 1.85rem 1.9rem;
+      border-radius: 26px;
+      background:
+        radial-gradient(120% 100% at 100% 0%, rgba(56, 189, 248, 0.42), transparent 58%),
+        linear-gradient(135deg, #1e3a8a 0%, #2563eb 52%, #0284c7 100%);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.38);
+      box-shadow:
+        0 1px 0 rgba(255, 255, 255, 0.45) inset,
+        0 7px 0 #172554,
+        0 28px 54px -16px rgba(37, 99, 235, 0.45);
+      transform-style: preserve-3d;
+      transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+      transition: transform 0.22s ease-out;
+      max-width: 470px;
+      overflow: hidden;
+    }
+
+    .bank-card::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: 26px;
+      background: radial-gradient(
+        circle 240px at var(--gx, 80%) var(--gy, 20%),
+        rgba(255, 255, 255, 0.26),
+        transparent 70%
+      );
+      pointer-events: none;
+    }
+
+    .bank-header {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      transform: translateZ(18px);
+    }
+
+    .bank-tier-label {
+      font-family: var(--font-mono);
+      font-size: 0.65rem;
+      letter-spacing: 0.1em;
+      color: rgba(255, 255, 255, 0.76);
+      margin-bottom: 0.2rem;
+    }
+
+    .bank-name {
+      font-family: var(--font-display);
+      font-size: 1.32rem;
+      font-weight: 800;
+      color: #ffffff;
+    }
+
+    .bank-logo {
+      font-size: 1.55rem;
+      color: rgba(255, 255, 255, 0.92);
+    }
+
+    .bank-chip-row {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin: 1.15rem 0 1.25rem;
+      transform: translateZ(22px);
+    }
+
+    .emv-chip {
+      width: 44px;
+      height: 32px;
+      border-radius: 7px;
+      background: linear-gradient(135deg, #ffffff 0%, #dbeafe 50%, #f8fafc 100%);
+      position: relative;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.22);
+    }
+
+    .emv-chip::before {
+      content: '';
+      position: absolute;
+      inset: 6px 12px;
+      border: 1px solid rgba(30, 58, 138, 0.25);
+      border-radius: 3px;
+    }
+
+    .nfc-icon {
+      transform: rotate(90deg);
+      font-size: 1.25rem;
+      color: rgba(255, 255, 255, 0.75);
+    }
+
+    .bank-number {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-bottom: 1.25rem;
+      transform: translateZ(26px);
+    }
+
+    .card-num-text {
+      font-family: var(--font-mono);
+      font-size: 1.38rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      color: #ffffff;
+    }
+
+    .copy-btn,
+    .qr-inline-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.38rem;
+      padding: 0.45rem 0.95rem;
+      border-radius: 99px;
+      font-family: var(--font-body);
+      font-size: 0.76rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform 0.25s var(--spring), background 0.25s ease;
+      background: rgba(255, 255, 255, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      color: #ffffff;
+    }
+
+    .qr-inline-btn {
+      background: #ffffff;
+      color: var(--blue);
+      border-color: #ffffff;
+    }
+
+    .copy-btn:hover,
+    .qr-inline-btn:hover {
+      transform: scale(1.05);
+    }
+
+    .bank-holder-row {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 0.75rem;
+      transform: translateZ(20px);
+    }
+
+    .bank-holder-caption {
+      font-size: 0.62rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      color: rgba(255, 255, 255, 0.72);
+      margin-bottom: 0.1rem;
+    }
+
+    .bank-holder {
+      font-family: var(--font-display);
+      font-size: 0.95rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: #ffffff;
+    }
+
+    @media (max-width: 920px) {
+      .connect-section {
+        grid-template-columns: 1fr;
+        max-width: 560px;
+        gap: 3rem;
+      }
+    }
+
+    /* Optional Admin Content */
+    .optional-chapter { padding: 2rem 0; }
+    .projects-grid, .news-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+    @media (max-width: 680px) { .projects-grid, .news-grid { grid-template-columns: 1fr; } }
+
+    /* ==== Clean Light Footer ==== */
+    .footer {
+      position: relative;
+      z-index: 2;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem 3rem;
+      border-top: 1px solid var(--line);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 1.4rem;
+    }
+
+    .footer-link {
+      color: var(--ink-soft);
+      font-weight: 600;
+      text-decoration: none;
+      transition: color 0.25s ease;
+    }
+
+    .footer-link:hover { color: var(--blue); }
+
+    /* ==== Light Modal & Toast ==== */
+    .modal {
+      position: fixed;
+      inset: 0;
+      z-index: 1000;
+      background: rgba(15, 23, 42, 0.45);
+      backdrop-filter: blur(14px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s ease;
+    }
+
+    .modal.active {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .modal-content {
+      position: relative;
+      width: 90%;
+      max-width: 380px;
+      padding: 2.1rem 1.8rem;
+      border-radius: 28px;
+      background: #ffffff;
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      box-shadow: 0 30px 60px -16px rgba(15, 23, 42, 0.25);
+      text-align: center;
+      transform: translateY(12px) scale(0.96);
+      transition: transform 0.35s var(--spring);
+    }
+
+    .modal.active .modal-content {
+      transform: translateY(0) scale(1);
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      border: none;
+      background: rgba(15, 23, 42, 0.06);
+      color: var(--ink);
+      font-size: 1.1rem;
+      cursor: pointer;
+    }
+
+    .qr-title {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--ink);
+      margin-bottom: 0.25rem;
+    }
+
+    .qr-desc {
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    .qr-image-display {
+      width: 232px;
+      height: 232px;
+      margin: 1.25rem auto;
+      padding: 10px;
+      border-radius: 20px;
+      background: #f8fafc;
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      display: grid;
+      place-items: center;
+    }
+
+    .qr-image-display img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 10px;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 1.8rem;
+      right: 1.8rem;
+      z-index: 1100;
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      padding: 0.8rem 1.35rem;
+      border-radius: 99px;
+      background: var(--ink);
+      color: #ffffff;
+      font-size: 0.85rem;
+      font-weight: 600;
+      box-shadow: 0 18px 36px -10px rgba(15, 23, 42, 0.35);
+      transform: translateY(80px);
+      opacity: 0;
+      transition: all 0.35s var(--spring);
+    }
+
+    .toast.active {
+      transform: translateY(0);
+      opacity: 1;
+    }
+
+    @media (max-width: 560px) {
+      .bank-card { padding: 1.5rem 1.35rem; }
+      .card-num-text { font-size: 1.14rem; }
+      .id-card-3d { padding: 1.35rem 1.25rem; }
+    }
+  </style>
+</head>
+<body id="top">
+
+  <!-- Floating Frosted-White Pill Navbar -->
+  <header class="youth-header">
+    <a href="#top" class="brand-mark">
+      <span class="brand-dot"></span>
+      <span class="logo-text">Văn Tiến Khánh</span>
+    </a>
+
+    <nav class="chapter-nav" aria-label="Điều hướng">
+      <a href="#gioi-thieu" class="chapter-link active" data-sec="gioi-thieu">Giới thiệu</a>
+      <a href="#goc-ca-nhan" class="chapter-link" data-sec="goc-ca-nhan">Góc cá nhân</a>
+      <a href="#ket-noi" class="chapter-link" data-sec="ket-noi">Kết nối &amp; VietQR</a>
+    </nav>
+
+    <div class="header-meta">
+      <span class="clock-chip hide-sm">Hà Nội · <span id="clock-display">00:00</span></span>
+      <button type="button" class="nav-audio-btn" id="nav-music-toggle" onclick="if(typeof toggleMusic==='function') toggleMusic();">
+        <span class="eq-mini"><i></i><i></i><i></i></span>
+        <span>Nhạc: <span id="nav-music-state">TẮT</span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="spatial-main">
+
+    <!-- ============================================================
+         SECTION 01: HERO + INTERACTIVE 3D PERSONAL ID PASS & VINYL
+         ============================================================ -->
+    <section id="gioi-thieu" class="hero-section">
+      <!-- Left: Friendly Youthful Intro -->
+      <div class="hero-left">
+        <div class="hello-pill">
+          <i class="ri-sparkling-2-fill"></i> Xin chào, rất vui được gặp bạn!
+        </div>
+
+        <h1 class="profile-name" data-editorial="youthful">
+          <span class="ed-name-top">Mình là</span>
+          <span class="ed-name-bottom">Văn Tiến Khánh</span>
+        </h1>
+
+        <p class="profile-bio">
+          Một góc nhỏ lưu giữ âm nhạc hay nghe, năng lượng tích cực mỗi ngày và nơi để bạn bè kết nối nhanh với mình.
+        </p>
+
+        <div class="vibe-tags">
+          <span class="vibe-tag"><i class="ri-headphone-fill"></i> Mê nhạc hay</span>
+          <span class="vibe-tag"><i class="ri-cup-fill"></i> Thích chill nhẹ nhàng</span>
+          <span class="vibe-tag"><i class="ri-sun-fill"></i> Sống tích cực</span>
+          <span class="vibe-tag"><i class="ri-map-pin-2-fill"></i> Hà Nội</span>
+        </div>
+
+        <div class="hero-cta-group">
+          <a href="#ket-noi" class="btn-primary-youth">
+            Kết nối với mình <i class="ri-arrow-right-up-line"></i>
+          </a>
+          <button type="button" class="btn-glass-youth" onclick="toggleModal(true)">
+            <i class="ri-qr-code-line"></i> Quét mã VietQR
+          </button>
+        </div>
+      </div>
+
+      <!-- Right: Purposeful, Tactile 3D Personal Pass & Spinning Vinyl Dock -->
+      <div class="hero-3d-stage">
+        <div class="stage-glow"></div>
+
+        <div class="id-card-3d" id="hero-id-card">
+          <div class="pass-slot"></div>
+
+          <div class="pass-top-row">
+            <span class="pass-badge">Thẻ Cá Nhân 3D</span>
+            <span class="pass-status">
+              <span class="status-dot"></span> Hà Nội, VN
+            </span>
+          </div>
+
+          <!-- Clean Empty Avatar Ring + Name -->
+          <div class="pass-identity">
+            <div class="avatar-bubble" title="Khung ảnh đại diện">
+              <img alt="Avatar" class="avatar-img" style="display: none;">
+            </div>
+            <div class="pass-user-info">
+              <div class="pass-name-row">
+                <span class="id-card-name-text">Văn Tiến Khánh</span>
+                <i class="ri-verified-badge-fill verified-icon" title="Chính chủ"></i>
+              </div>
+              <div class="pass-handle">vantienkhanh.id.vn</div>
+            </div>
+          </div>
+
+          <!-- Quick 3D Floating Chips -->
+          <div class="pass-quick-grid">
+            <a href="https://www.facebook.com/khanhtinevna008" target="_blank" rel="noopener noreferrer" class="pass-chip">
+              <i class="ri-facebook-circle-fill"></i>
+              <span>Facebook</span>
+            </a>
+            <a href="https://t.me/iamkyto" target="_blank" rel="noopener noreferrer" class="pass-chip">
+              <i class="ri-telegram-fill"></i>
+              <span>Telegram</span>
+            </a>
+            <button type="button" class="pass-chip" onclick="toggleModal(true)">
+              <i class="ri-qr-code-line"></i>
+              <span>VietQR</span>
+            </button>
+          </div>
+
+          <!-- 3D Pop-Out Vinyl Music Player -->
+          <div id="music-player" class="vinyl-dock music-widget paused" title="Bấm để phát / tạm dừng nhạc">
+            <div class="vinyl-disc"></div>
+            <div class="vinyl-info">
+              <div class="music-status">Nhạc nền · Tạm dừng</div>
+              <div class="music-title">Nơi Này Có Anh - Sơn Tùng M-TP</div>
+            </div>
+            <div class="vinyl-actions">
+              <span class="play-state-badge">
+                <i class="ri-play-fill icon-play"></i>
+                <i class="ri-pause-fill icon-pause"></i>
+              </span>
+              <button type="button" class="skip-link" title="Đổi bài kế tiếp" onclick="if(typeof nextCustomTrack==='function') nextCustomTrack(event);">
+                <i class="ri-skip-forward-fill"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 02: GÓC CÁ NHÂN & ĐỜI THƯỜNG (3D SPATIAL TILT CARDS)
+         ============================================================ -->
+    <section id="goc-ca-nhan" class="vibe-section">
+      <div class="section-head">
+        <div class="hello-pill"><i class="ri-compass-3-fill"></i> Đôi nét đời thường</div>
+        <h2 class="youth-heading">Nhịp sống trẻ trung, <span>đơn giản &amp; tích cực.</span></h2>
+        <p class="section-sub">
+          Không cầu kỳ phức tạp — chỉ là vài sở thích quen thuộc giúp mỗi ngày luôn thoải mái và nhiều niềm vui.
+        </p>
+      </div>
+
+      <div class="spatial-cards-grid">
+        <article class="tilt-card-3d js-tilt">
+          <div class="cube-icon-3d">
+            <i class="ri-headphone-fill"></i>
+          </div>
+          <h3 class="tilt-card-title">Gu âm nhạc</h3>
+          <p class="tilt-card-desc">
+            Thích bật một vài bản nhạc trẻ, ballad quen thuộc mỗi lúc rảnh rỗi, đi dạo phố hay ngồi thư giãn cuối ngày.
+          </p>
+        </article>
+
+        <article class="tilt-card-3d js-tilt">
+          <div class="cube-icon-3d sky-tone">
+            <i class="ri-cup-fill"></i>
+          </div>
+          <h3 class="tilt-card-title">Góc chill bạn bè</h3>
+          <p class="tilt-card-desc">
+            Yêu sự tự do, thoải mái và những buổi cà phê trò chuyện rôm rả, lưu giữ những khoảnh khắc vui vẻ bên bạn bè.
+          </p>
+        </article>
+
+        <article class="tilt-card-3d js-tilt">
+          <div class="cube-icon-3d indigo-tone">
+            <i class="ri-sun-fill"></i>
+          </div>
+          <h3 class="tilt-card-title">Năng lượng tích cực</h3>
+          <p class="tilt-card-desc">
+            Hoà đồng, cởi mở và luôn giữ tinh thần lạc quan, nhẹ nhàng đón nhận mọi điều mới mẻ trong cuộc sống.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 03: KẾT NỐI MẠNG XÃ HỘI & THẺ CÁ NHÂN 3D VIETQR
+         ============================================================ -->
+    <section id="ket-noi" class="connect-section">
+      <!-- Left: Social Links -->
+      <div>
+        <div class="hello-pill"><i class="ri-chat-smile-3-fill"></i> Giữ liên lạc nhé</div>
+        <h2 class="youth-heading">Tìm mình trên <span>mạng xã hội</span></h2>
+        <p class="section-sub">Nhắn tin hoặc kết bạn nhanh với mình qua các kênh chính chủ bên dưới.</p>
+
+        <div class="editorial-links-wrap">
+          <div id="editorial-social-list"></div>
+          <div class="editorial-link-row" role="button" tabindex="0" onclick="copyPersonalLink()">
+            <span class="ed-row-num"><i class="ri-share-forward-fill"></i></span>
+            <span class="ed-row-title">Chia sẻ trang cá nhân</span>
+            <span class="ed-row-meta">vantienkhanh.id.vn</span>
+            <span class="ed-row-arrow"><i class="ri-file-copy-line"></i></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: 3D Metallic Sky-Cobalt Vietcombank Card -->
+      <div>
+        <div class="hello-pill"><i class="ri-flashlight-fill"></i> Chuyển khoản 1 chạm</div>
+        <h2 class="youth-heading">Thẻ cá nhân &amp; <span>VietQR</span></h2>
+        <p class="transfer-lead">
+          Cần chuyển khoản cà phê hay gửi tiền nhanh cho mình? Bấm chép số tài khoản hoặc mở mã VietQR ngay bên dưới nhé!
+        </p>
+
+        <div class="payment-grid" id="portfolio-payment-grid"></div>
+      </div>
+    </section>
+
+    <!-- Optional Admin-Managed Sections -->
+    <section id="personal-items-section" class="optional-chapter" style="display: none;">
+      <div class="hello-pill"><i class="ri-sparkling-2-fill"></i> Góc chia sẻ</div>
+      <div class="projects-grid"></div>
+    </section>
+
+    <section id="personal-posts-section" class="optional-chapter" style="display: none;">
+      <div class="hello-pill"><i class="ri-article-fill"></i> Khoảnh khắc</div>
+      <div class="news-grid" id="portfolio-news-grid"></div>
+    </section>
+
+  </main>
+
+  <!-- Clean Minimal Footer -->
+  <footer class="footer">
+    <p>&copy; <span id="year-container">2026</span> Văn Tiến Khánh · Góc nhỏ cá nhân.</p>
+    <div class="footer-links">
+      <a href="#top" class="footer-link">Đầu trang</a>
+      <a href="https://www.facebook.com/khanhtinevna008" target="_blank" rel="noopener noreferrer" class="footer-link">Facebook</a>
+      <a href="https://t.me/iamkyto" target="_blank" rel="noopener noreferrer" class="footer-link">Telegram</a>
+    </div>
+  </footer>
+
+  <!-- VietQR Modal -->
+  <div class="modal" id="qr-modal" onclick="if(event.target===this) toggleModal(false)">
+    <div class="modal-content">
+      <button class="modal-close" onclick="toggleModal(false)">&times;</button>
+      <h3 class="qr-title">Mã VietQR Cá Nhân</h3>
+      <p class="qr-desc">Mở app ngân hàng quét mã để chuyển khoản nhanh</p>
+      <div class="qr-image-display">
+        <img src="./assets/img/vcb_qr.png" alt="Vietcombank QR Code" onerror="this.src='https://img.vietqr.io/image/vcb-1064827480-compact2.png?amount=0&addInfo=Chuyen%20khoan%20VTK&accountName=VAN%20TIEN%20KHANH'">
+      </div>
+      <p class="qr-desc-detail" style="font-size: 0.8rem; font-family: var(--font-mono); color: var(--muted);">Vietcombank · <strong>1064827480</strong> · VAN TIEN KHANH</p>
+    </div>
+  </div>
+
+  <!-- News Detail Modal -->
+  <div class="modal" id="news-modal" onclick="if(event.target===this && typeof toggleNewsModal==='function') toggleNewsModal(false)">
+    <div class="modal-content" style="max-width: 520px; text-align: left;">
+      <button class="modal-close" onclick="toggleNewsModal(false)">&times;</button>
+      <span class="news-modal-date" style="font-size: 0.76rem; color: var(--muted);"></span>
+      <h3 class="news-modal-title" style="margin: 0.4rem 0 1rem; font-size: 1.35rem; color: var(--ink);"></h3>
+      <div style="width: 100%; border-radius: 14px; overflow: hidden; margin-bottom: 1rem; max-height: 240px;">
+        <img src="" alt="" class="news-modal-img" style="width: 100%; height: 100%; object-fit: cover;">
+      </div>
+      <div class="news-modal-content" style="font-size: 0.92rem; line-height: 1.65; color: var(--ink-soft); max-height: 220px; overflow-y: auto;"></div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast-message">
+    <i class="ri-checkbox-circle-fill" style="color: #38bdf8;"></i>
+    <span id="toast-text">Đã sao chép!</span>
+  </div>
+  <div id="fui-toast"></div>
+
+  <!-- Scripts -->
+  <script src="./assets/js/libs/jquery-3.7.1.min.js"></script>
+  <script src="./assets/js/libs/fuiToast.min.js"></script>
+  <script src="./assets/js/libs/fancybox.umd.js"></script>
+  <script src="./assets/js/common.js?v=8.1"></script>
+
+  <script>
+    window.VTK_3D_ENGINE = true;
+
+    function showToast(message) {
+      var toast = document.getElementById('toast-message');
+      var text = document.getElementById('toast-text');
+      if (!toast || !text) return;
+      text.textContent = message;
+      toast.classList.add('active');
+      clearTimeout(window._vtkToastTimer);
+      window._vtkToastTimer = setTimeout(function () {
+        toast.classList.remove('active');
+      }, 2600);
+    }
+
+    function toggleModal(show) {
+      var modal = document.getElementById('qr-modal');
+      if (modal) modal.classList.toggle('active', !!show);
+    }
+
+    function copyPersonalLink() {
+      var url = window.location.href.indexOf('localhost') !== -1 ? 'https://vantienkhanh.id.vn' : window.location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function () {
+          showToast('Đã chép link vantienkhanh.id.vn!');
+        });
+      } else {
+        showToast('vantienkhanh.id.vn');
+      }
+    }
+
+    function updateClock() {
+      var now = new Date();
+      var pad = function (n) { return n < 10 ? '0' + n : '' + n; };
+      var el = document.getElementById('clock-display');
+      if (el) el.textContent = pad(now.getHours()) + ':' + pad(now.getMinutes());
+    }
+    setInterval(updateClock, 1000);
+    updateClock();
+
+    // Active Navbar Section Highlighting
+    (function initNavTracking() {
+      if (!('IntersectionObserver' in window)) return;
+      var links = document.querySelectorAll('.chapter-link[data-sec]');
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (!e.isIntersecting) return;
+          var id = e.target.id;
+          links.forEach(function (l) {
+            l.classList.toggle('active', l.getAttribute('data-sec') === id);
+          });
+        });
+      }, { threshold: 0.35 });
+      ['gioi-thieu', 'goc-ca-nhan', 'ket-noi'].forEach(function (id) {
+        var el = document.getElementById(id);
+        if (el) io.observe(el);
+      });
+    })();
+
+    // Interactive 3D Spatial Tilt & Specular Light Tracking (ID Pass, Lifestyle Cards, Bank Card)
+    (function initSpatial3DCards() {
+      var heroCard = document.getElementById('hero-id-card');
+      var hoveringHero = false;
+
+      if (window.matchMedia('(hover: none)').matches) return;
+
+      document.addEventListener('mousemove', function (e) {
+        var target = e.target.closest && e.target.closest('#hero-id-card, .js-tilt, .bank-card');
+        if (!target) return;
+
+        if (target === heroCard) hoveringHero = true;
+
+        var r = target.getBoundingClientRect();
+        var px = (e.clientX - r.left) / r.width;
+        var py = (e.clientY - r.top) / r.height;
+        var maxDeg = target === heroCard ? 12 : 9;
+
+        target.style.setProperty('--ry', ((px - 0.5) * maxDeg * 2).toFixed(2) + 'deg');
+        target.style.setProperty('--rx', (-(py - 0.5) * maxDeg * 2).toFixed(2) + 'deg');
+        target.style.setProperty('--gx', (px * 100).toFixed(1) + '%');
+        target.style.setProperty('--gy', (py * 100).toFixed(1) + '%');
+      }, { passive: true });
+
+      document.addEventListener('mouseout', function (e) {
+        var target = e.target.closest && e.target.closest('#hero-id-card, .js-tilt, .bank-card');
+        if (target && !target.contains(e.relatedTarget)) {
+          if (target === heroCard) {
+            hoveringHero = false;
+          } else {
+            target.style.setProperty('--rx', '0deg');
+            target.style.setProperty('--ry', '0deg');
+          }
+        }
+      });
+
+      // Gentle 3D breathing float on Hero 3D Pass when idle
+      if (heroCard) {
+        var t0 = performance.now();
+        function floatPass(now) {
+          requestAnimationFrame(floatPass);
+          if (hoveringHero || document.hidden) return;
+          var s = (now - t0) * 0.001;
+          var rx = Math.sin(s * 1.1) * 3.2 + 2.5;
+          var ry = Math.cos(s * 0.85) * 4.5 - 4.0;
+          heroCard.style.setProperty('--rx', rx.toFixed(2) + 'deg');
+          heroCard.style.setProperty('--ry', ry.toFixed(2) + 'deg');
+          heroCard.style.setProperty('--gx', (42 + Math.cos(s * 0.9) * 18).toFixed(1) + '%');
+          heroCard.style.setProperty('--gy', (30 + Math.sin(s * 1.1) * 14).toFixed(1) + '%');
+        }
+        requestAnimationFrame(floatPass);
+      }
+    })();
+  </script>
+</body>
+</html>
