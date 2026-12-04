@@ -21,6 +21,13 @@ const DEFAULT_PAYMENTS = [
     { id: "pay-1", bankName: "Vietcombank", accountNumber: "1064827480", accountName: "VAN TIEN KHANH", logoUrl: "https://api.vietqr.io/img/VCB.png" }
 ];
 
+const DEFAULT_CRYPTO_USDT = {
+    symbol: "USDT",
+    network: "BEP20 (BNB Smart Chain)",
+    address: "0x472f2f2c11ee086f0e6d2e6a213d589b6d759da9",
+    qrUrl: "./assets/img/usdt_bep20_qr.png"
+};
+
 // Helper for i18n lookup with safe Vietnamese fallback (for admin.html compatibility)
 function _t(key, fallback) {
     if (window.VTK_I18N && typeof window.VTK_I18N.t === "function") {
@@ -227,13 +234,13 @@ window.updateProfileDOM = function updateProfileDOM() {
         });
     }
 
-    // 3D Iridescent Personal Bank Card
+    // 3D Centurion Bank Card + USDT (BEP20) Crypto Vault Card
     const portfolioPaymentGrid = document.getElementById("portfolio-payment-grid");
     if (portfolioPaymentGrid) {
         portfolioPaymentGrid.innerHTML = "";
-        if (payments.length === 0) {
-            portfolioPaymentGrid.innerHTML = `<p style="color: var(--muted);">${_t("noPaymentConfigured", "Chưa cấu hình tài khoản thanh toán.")}</p>`;
-        } else {
+
+        const buildBankCards = () => {
+            const cards = [];
             payments.forEach(pay => {
                 const bankCard = document.createElement("div");
                 bankCard.className = "bank-card";
@@ -268,8 +275,66 @@ window.updateProfileDOM = function updateProfileDOM() {
                       </button>
                     </div>
                 `;
-                portfolioPaymentGrid.appendChild(bankCard);
+                cards.push(bankCard);
             });
+            return cards;
+        };
+
+        const buildUsdtCard = () => {
+            const addr = DEFAULT_CRYPTO_USDT.address;
+            const prefix = addr.slice(0, 6);
+            const middle = addr.slice(6, -4);
+            const suffix = addr.slice(-4);
+
+            const cryptoCard = document.createElement("div");
+            cryptoCard.className = "bank-card crypto-card";
+            cryptoCard.innerHTML = `
+                <div class="bank-header">
+                  <div>
+                    <div class="bank-tier-label">${_t("usdtTierLabel", "VÍ TIỀN MÃ HÓA · CRYPTO WALLET")}</div>
+                    <div class="crypto-title-row">
+                      <span class="bank-name">USDT</span>
+                      <span class="crypto-net-badge"><span class="net-dot"></span> ${_t("usdtNetworkBadge", "BEP20 · BSC")}</span>
+                    </div>
+                  </div>
+                  <i class="ri-copper-coin-fill bank-logo"></i>
+                </div>
+
+                <div class="crypto-addr-section">
+                  <div class="bank-holder-caption">${_t("usdtAddrCaption", "ĐỊA CHỈ VÍ USDT (MẠNG BEP20 / BNB SMART CHAIN)")}</div>
+                  <div class="crypto-addr-box" onclick="copyUsdtAddress()" title="Click to copy">
+                    <span class="addr-hi">${prefix}</span><span class="addr-mid">${middle}</span><span class="addr-hi">${suffix}</span>
+                  </div>
+                </div>
+
+                <div class="bank-holder-row crypto-footer-row">
+                  <div class="crypto-warn-note">
+                    <i class="ri-shield-check-line"></i>
+                    <span>${_t("usdtWarning", "Chỉ gửi USDT đúng mạng BEP20 (BNB Smart Chain)")}</span>
+                  </div>
+                  <div class="crypto-btn-group">
+                    <button type="button" class="copy-btn" onclick="copyUsdtAddress()">
+                      <i class="ri-file-copy-line"></i> ${_t("usdtCopyBtn", "Chép Ví")}
+                    </button>
+                    <button type="button" class="qr-inline-btn" onclick="openUsdtModal()">
+                      <i class="ri-qr-code-line"></i> ${_t("usdtQrBtn", "QR USDT")}
+                    </button>
+                  </div>
+                </div>
+            `;
+            return cryptoCard;
+        };
+
+        const bankCards = buildBankCards();
+        const usdtCard = buildUsdtCard();
+
+        // Put USDT first for English & Chinese clients, Vietcombank first for Vietnamese clients
+        if (lang === "en" || lang === "zh") {
+            portfolioPaymentGrid.appendChild(usdtCard);
+            bankCards.forEach(c => portfolioPaymentGrid.appendChild(c));
+        } else {
+            bankCards.forEach(c => portfolioPaymentGrid.appendChild(c));
+            portfolioPaymentGrid.appendChild(usdtCard);
         }
     }
 
@@ -561,11 +626,43 @@ window.copyCardNumText = function (btn, text) {
     }
 };
 
+window.copyUsdtAddress = function () {
+    const addr = DEFAULT_CRYPTO_USDT.address;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(addr).then(() => {
+            if (window.showToast) {
+                showToast(_t("toastCopiedUsdt", "Đã sao chép địa chỉ ví USDT (BEP20)!"));
+            }
+        });
+    }
+};
+
+window.switchPaymentModalTab = function (tab) {
+    const modal = document.getElementById("qr-modal");
+    if (!modal) return;
+
+    modal.querySelectorAll("[data-pay-tab]").forEach(btn => {
+        btn.classList.toggle("active", btn.getAttribute("data-pay-tab") === tab);
+    });
+
+    const bankPane = document.getElementById("modal-pane-bank");
+    const usdtPane = document.getElementById("modal-pane-usdt");
+    if (bankPane) bankPane.style.display = tab === "bank" ? "block" : "none";
+    if (usdtPane) usdtPane.style.display = tab === "usdt" ? "block" : "none";
+};
+
+window.openUsdtModal = function () {
+    window.switchPaymentModalTab("usdt");
+    if (typeof window.toggleModal === "function") {
+        window.toggleModal(true, "usdt");
+    }
+};
+
 window.openQRModal = function (pay) {
     const modal = document.getElementById("qr-modal");
     if (!modal) return;
 
-    const modalTitle = modal.querySelector(".qr-title");
+    const modalTitle = modal.querySelector("#bank-qr-title");
     if (modalTitle) modalTitle.textContent = `${_t("qrModalTitle", "Mã QR")} · ${pay.bankName}`;
 
     let bankCode = pay.bankName.toLowerCase().replace(/\s/g, "");
@@ -584,15 +681,17 @@ window.openQRModal = function (pay) {
         qrUrl = `https://img.vietqr.io/image/${bankCode}-${pay.accountNumber}-compact2.png?amount=0&addInfo=VTK%20Project&accountName=${encodeURIComponent(pay.accountName)}`;
     }
 
-    const qrImg = modal.querySelector(".qr-image-display img");
+    const qrImg = modal.querySelector("#bank-qr-img");
     if (qrImg) qrImg.src = qrUrl;
 
-    const descP = modal.querySelector(".qr-desc-detail");
+    const descP = modal.querySelector("#bank-qr-detail");
     if (descP) {
         descP.innerHTML = `${_t("qrAccountPrefix", "Số tài khoản")}: <strong>${pay.accountNumber}</strong> · <strong>${pay.accountName}</strong>`;
     }
+
+    window.switchPaymentModalTab("bank");
     if (typeof window.toggleModal === "function") {
-        window.toggleModal(true);
+        window.toggleModal(true, "bank");
     }
 };
 

@@ -1716,6 +1716,9 @@
 
     .payment-grid {
       perspective: 1100px;
+      display: flex;
+      flex-direction: column;
+      gap: 1.3rem;
     }
 
     .bank-card {
@@ -1897,6 +1900,159 @@
       font-weight: 700;
       letter-spacing: 0.07em;
       color: #ffffff;
+    }
+
+    /* USDT (BEP20) Crypto Vault Card Extensions */
+    .bank-card.crypto-card {
+      background:
+        repeating-linear-gradient(125deg, rgba(255, 255, 255, 0.015) 0px, rgba(255, 255, 255, 0.015) 1px, transparent 1px, transparent 4px),
+        radial-gradient(110% 95% at 100% 0%, rgba(226, 192, 132, 0.25), rgba(34, 197, 94, 0.1) 48%, transparent 68%),
+        linear-gradient(140deg, #161816 0%, #0b0c0e 54%, #191611 100%);
+    }
+
+    .crypto-title-row {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+
+    .crypto-net-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      padding: 0.2rem 0.62rem;
+      border-radius: 99px;
+      background: rgba(226, 192, 132, 0.14);
+      border: 1px solid rgba(226, 192, 132, 0.38);
+      color: #f6e7c8;
+    }
+
+    .crypto-net-badge .net-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #22c55e;
+    }
+
+    .crypto-addr-section {
+      position: relative;
+      z-index: 2;
+      margin: 1.1rem 0 1.15rem;
+      transform: translateZ(24px);
+    }
+
+    .crypto-addr-box {
+      margin-top: 0.35rem;
+      padding: 0.72rem 0.9rem;
+      border-radius: 13px;
+      background: rgba(0, 0, 0, 0.42);
+      border: 1px solid rgba(226, 192, 132, 0.24);
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      line-height: 1.5;
+      word-break: break-all;
+      cursor: pointer;
+      transition: border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .crypto-addr-box:hover {
+      border-color: rgba(226, 192, 132, 0.6);
+      background: rgba(0, 0, 0, 0.58);
+    }
+
+    .crypto-addr-box .addr-hi {
+      color: #f6e7c8;
+      font-weight: 700;
+    }
+
+    .crypto-addr-box .addr-mid {
+      color: rgba(245, 244, 240, 0.78);
+    }
+
+    .crypto-footer-row {
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .crypto-warn-note {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.72rem;
+      color: rgba(246, 231, 200, 0.78);
+      flex: 1 1 160px;
+    }
+
+    .crypto-warn-note i {
+      color: #22c55e;
+      font-size: 0.9rem;
+      flex-shrink: 0;
+    }
+
+    .crypto-btn-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      flex-shrink: 0;
+    }
+
+    /* Dual-Tab Payment Modal Extensions */
+    .modal-pay-tabs {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px;
+      border-radius: 99px;
+      background: var(--bg-pill);
+      border: 1px solid var(--line);
+      gap: 4px;
+      margin-bottom: 1.15rem;
+    }
+
+    .modal-pay-tab {
+      border: none;
+      background: transparent;
+      color: var(--ink-soft);
+      font-family: var(--font-body);
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 0.38rem 0.88rem;
+      border-radius: 99px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .modal-pay-tab:hover {
+      color: var(--ink);
+    }
+
+    .modal-pay-tab.active {
+      background: var(--accent-grad);
+      color: var(--gold-ink);
+    }
+
+    .modal-usdt-addr {
+      margin: 0.2rem auto 0.85rem;
+      padding: 0.62rem 0.8rem;
+      border-radius: 12px;
+      background: var(--bg-pill);
+      border: 1px solid var(--line-strong);
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      word-break: break-all;
+      color: var(--ink);
+      line-height: 1.45;
+    }
+
+    .modal-copy-full-btn {
+      width: 100%;
+      padding: 0.72rem 1rem;
+      font-size: 0.82rem;
     }
 
     @media (max-width: 920px) {
@@ -2528,16 +2684,39 @@
     </div>
   </footer>
 
-  <!-- VietQR Modal -->
+  <!-- Dual Payment Modal: VietQR & USDT (BEP20) -->
   <div class="modal" id="qr-modal" onclick="if(event.target===this) toggleModal(false)">
-    <div class="modal-content">
+    <div class="modal-content" style="max-width: 410px;">
       <button type="button" class="modal-close" onclick="toggleModal(false)">&times;</button>
-      <h3 class="qr-title" data-i18n="qrModalTitle">Quét Mã VietQR Chính Chủ</h3>
-      <p class="qr-desc" data-i18n="qrModalDesc">Mở ứng dụng Ngân hàng bất kỳ để quét mã chuyển khoản nhanh</p>
-      <div class="qr-image-display">
-        <img src="./assets/img/vcb_qr.png" alt="Vietcombank QR Code" onerror="this.src='https://img.vietqr.io/image/vcb-1064827480-compact2.png?amount=0&addInfo=VTK%20Project&accountName=VAN%20TIEN%20KHANH'">
+
+      <div class="modal-pay-tabs" role="tablist">
+        <button type="button" class="modal-pay-tab active" data-pay-tab="bank" onclick="switchPaymentModalTab('bank')" data-i18n="modalTabBank">Ngân hàng VietQR</button>
+        <button type="button" class="modal-pay-tab" data-pay-tab="usdt" onclick="switchPaymentModalTab('usdt')" data-i18n="modalTabUsdt">USDT (BEP20)</button>
       </div>
-      <p class="qr-desc-detail" style="font-size: 0.8rem; font-family: var(--font-mono); color: var(--muted);">Vietcombank · <strong>1064827480</strong> · VAN TIEN KHANH</p>
+
+      <!-- Pane 1: Bank VietQR -->
+      <div id="modal-pane-bank">
+        <h3 class="qr-title" id="bank-qr-title" data-i18n="qrModalTitle">Quét Mã VietQR Chính Chủ</h3>
+        <p class="qr-desc" data-i18n="qrModalDesc">Mở ứng dụng Ngân hàng bất kỳ để quét mã chuyển khoản nhanh</p>
+        <div class="qr-image-display">
+          <img id="bank-qr-img" src="./assets/img/vcb_qr.png" alt="Vietcombank QR Code" onerror="this.src='https://img.vietqr.io/image/vcb-1064827480-compact2.png?amount=0&addInfo=VTK%20Project&accountName=VAN%20TIEN%20KHANH'">
+        </div>
+        <p class="qr-desc-detail" id="bank-qr-detail" style="font-size: 0.8rem; font-family: var(--font-mono); color: var(--muted);">Vietcombank · <strong>1064827480</strong> · VAN TIEN KHANH</p>
+      </div>
+
+      <!-- Pane 2: USDT (BEP20) -->
+      <div id="modal-pane-usdt" style="display: none;">
+        <h3 class="qr-title" data-i18n="usdtModalTitle">Thanh Toán USDT (BEP20)</h3>
+        <p class="qr-desc" data-i18n="usdtModalDesc">Quét mã QR hoặc sao chép địa chỉ ví mạng BNB Smart Chain (BEP20)</p>
+        <div class="qr-image-display">
+          <img src="./assets/img/usdt_bep20_qr.png" alt="USDT BEP20 QR Code">
+        </div>
+        <div class="modal-usdt-addr">0x472f2f2c11ee086f0e6d2e6a213d589b6d759da9</div>
+        <button type="button" class="btn-primary-youth modal-copy-full-btn" onclick="copyUsdtAddress()">
+          <i class="ri-file-copy-line"></i>
+          <span data-i18n="usdtModalCopyBtn">Sao chép địa chỉ ví USDT</span>
+        </button>
+      </div>
     </div>
   </div>
 
@@ -2565,8 +2744,8 @@
   <script src="./assets/js/libs/jquery-3.7.1.min.js"></script>
   <script src="./assets/js/libs/fuiToast.min.js"></script>
   <script src="./assets/js/libs/fancybox.umd.js"></script>
-  <script src="./assets/js/i18n.js?v=10.1"></script>
-  <script src="./assets/js/common.js?v=10.0"></script>
+  <script src="./assets/js/i18n.js?v=10.2"></script>
+  <script src="./assets/js/common.js?v=10.2"></script>
   <script src="./assets/js/cursor-magic.js?v=10.0"></script>
 
   <script>
@@ -2593,9 +2772,14 @@
       }, 2700);
     }
 
-    function toggleModal(show) {
+    function toggleModal(show, explicitTab) {
       var modal = document.getElementById('qr-modal');
-      if (modal) modal.classList.toggle('active', !!show);
+      if (!modal) return;
+      if (show && !explicitTab && typeof window.switchPaymentModalTab === 'function') {
+        var lang = (window.VTK_I18N && VTK_I18N.getLang()) || 'vi';
+        window.switchPaymentModalTab(lang === 'vi' ? 'bank' : 'usdt');
+      }
+      modal.classList.toggle('active', !!show);
     }
 
     function copyPersonalLink() {
