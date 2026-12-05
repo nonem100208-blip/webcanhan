@@ -13,9 +13,9 @@
       metaDesc: 'Văn Tiến Khánh — Nhận làm Tool tự động hóa, Bot Telegram/Discord/API theo nhu cầu khách hàng (VI · EN · ZH) và không gian cá nhân.',
 
       // Header & Navigation
-      brandRole: 'Creator · Tool & Bot Dev',
+      brandRole: 'Tool · Bot · Web Studio',
       navIntro: 'Giới thiệu',
-      navServices: 'Làm Tool & Bot',
+      navServices: 'Tool · Bot · Web',
       navStudio: 'Demo & Báo giá',
       navVibe: 'Góc cá nhân',
       navConnect: 'Kết nối & Thanh toán',
@@ -26,16 +26,16 @@
       themeTooltip: 'Đổi giao diện Sáng / Tối',
 
       // Hero Section
-      heroAvail: 'Đang nhận dự án · Nhận làm Tool & Bot theo yêu cầu',
+      heroAvail: 'Đang nhận dự án · Thiết kế Tool, Bot & Website theo yêu cầu',
       heroGreeting: 'Xin chào, mình là',
       heroName: 'Văn Tiến Khánh',
       heroRoles: [
         'Thiết kế Tool Tự Động Hóa theo yêu cầu',
         'Phát triển Bot Telegram · Discord · Đa nền tảng',
-        'Tích hợp API · Cào dữ liệu · AI Chatbot',
+        'Thiết kế Website · Landing Page sang trọng chuẩn yêu cầu',
         'Tối ưu quy trình · Tiết kiệm 90% thời gian thủ công'
       ],
-      heroBio: 'Mình chuyên thiết kế & lập trình các loại <strong>Tool tự động hóa</strong>, <strong>Bot thông minh</strong> và công cụ phần mềm may đo theo đúng nhu cầu riêng của bạn — đồng thời đây cũng là góc nhỏ lưu giữ âm nhạc và kết nối bạn bè.',
+      heroBio: 'Mình chuyên thiết kế & lập trình <strong>Tool tự động hóa</strong>, <strong>Bot thông minh</strong> và <strong>Website theo yêu cầu</strong> bám sát đúng nhu cầu riêng của bạn — đồng thời đây cũng là góc nhỏ lưu giữ âm nhạc và kết nối bạn bè.',
       vibeTag1: 'Làm Tool & Bot 1-1',
       vibeTag2: 'Tự động hóa & API',
       vibeTag3: 'Hỗ trợ VI · EN · 中文',
@@ -69,15 +69,15 @@
         'Discord Automation Bot',
         'Tool Tự Động Hóa Trình Duyệt',
         'Chạy Đa Luồng & Quản Lý Proxy',
-        'Cào Dữ Liệu & Xuất Excel / Sheets',
-        'Tích Hợp VietQR & Webhook Tự Động',
+        'Thiết Kế Website & Landing Page Theo Yêu Cầu',
+        'Tích Hợp VietQR · USDT & Webhook Tự Động',
         'AI Chatbot (GPT · Claude · Gemini)',
         'Phần Mềm Windows GUI Theo Yêu Cầu'
       ],
 
       // Services Section
-      srvBadge: 'Dịch vụ lập trình theo yêu cầu',
-      srvHeading: 'Nhận làm Tool &amp; Bot <span>chuẩn theo nhu cầu của bạn.</span>',
+      srvBadge: 'Dịch vụ lập trình & thiết kế theo yêu cầu',
+      srvHeading: 'Nhận làm Tool, Bot &amp; Web <span>chuẩn theo nhu cầu của bạn.</span>',
       srvSub: 'Biến mọi thao tác thủ công lặp đi lặp lại thành công cụ tự động chạy mượt chỉ với 1 cú nhấp chuột — bảo mật, tốc độ cao và dễ sử dụng ngay cả khi bạn không rành kỹ thuật.',
 
       srv1Tag: 'Phổ biến nhất',
@@ -98,14 +98,14 @@
       srv2Feat4: 'Giao diện tiếng Việt / Anh / Trung trực quan, bấm 1 nút là chạy',
       srv2Btn: 'Đặt làm Tool Automation',
 
-      srv3Tag: 'Dữ liệu chuẩn xác',
-      srv3Title: 'Tool Cào Dữ Liệu, Check Live &amp; Nối API',
-      srv3Desc: 'Thu thập, xử lý dữ liệu số lượng lớn và đồng bộ hóa tự động giữa các nền tảng mà bạn đang vận hành.',
-      srv3Feat1: 'Cào dữ liệu sản phẩm, giá cả, thông tin web xuất ra Excel / Google Sheets',
-      srv3Feat2: 'Tool check live, lọc dữ liệu, kiểm tra trạng thái tốc độ cao',
-      srv3Feat3: 'Đấu nối REST API, Webhook đồng bộ giữa Web, CRM và Telegram',
-      srv3Feat4: 'Cơ chế chống chặn thông minh, chạy bền bỉ và dễ bảo trì',
-      srv3Btn: 'Đặt làm Tool Dữ liệu / API',
+      srv3Tag: 'Giao diện sang trọng',
+      srv3Title: 'Thiết Kế Website Theo Yêu Cầu',
+      srv3Desc: 'Thiết kế & lập trình website cá nhân, landing page giới thiệu dịch vụ và web bán hàng tự động với giao diện hiện đại, mượt mà trên mọi thiết bị.',
+      srv3Feat1: 'Web cá nhân (Portfolio/Bio), Landing Page & Website thương hiệu độc quyền',
+      srv3Feat2: 'Web dịch vụ / bán hàng tích hợp thanh toán VietQR & USDT tự động',
+      srv3Feat3: 'Tốc độ tải siêu nhanh, chuẩn SEO, hiển thị đẹp trên Điện thoại & Máy tính',
+      srv3Feat4: 'Hỗ trợ đa ngôn ngữ (Việt · Anh · Trung), dễ quản trị & gắn tên miền riêng',
+      srv3Btn: 'Đặt thiết kế Website',
 
       srv4Tag: 'May đo 1-1',
       srv4Title: 'Phần Mềm &amp; Công Cụ Thiết Kế Riêng',
@@ -129,6 +129,11 @@
       wfStep4Num: 'BƯỚC 04',
       wfStep4Title: 'Bàn giao & Bảo hành',
       wfStep4Desc: 'Bàn giao đầy đủ công cụ, hướng dẫn sử dụng tận tình và đồng hành bảo hành kỹ thuật 1-1.',
+      featuredRibbon: 'ĐƯỢC ĐẶT NHIỀU NHẤT',
+      ctaBannerTag: 'TƯ VẤN & BÁO GIÁ TRỰC TIẾP 1-1',
+      ctaBannerTitle: 'Bạn đã có ý tưởng <span>Tool, Bot hoặc Website</span> riêng?',
+      ctaBannerSub: 'Nhắn trực tiếp cho mình qua Telegram để được tư vấn hướng làm tối ưu và nhận báo giá nhanh hoàn toàn miễn phí.',
+      ctaBannerBtn: 'Trao đổi ngay trên Telegram',
 
       // Interactive Studio (Simulator + Custom Brief Builder)
       studioBadge: 'Trải nghiệm thực tế & Đặt hàng nhanh',
@@ -151,7 +156,8 @@
       formTypes: {
         bot: 'Bot Telegram / Discord',
         auto: 'Tool Tự Động Hóa (Web/PC)',
-        data: 'Cào Dữ Liệu / Nối API',
+        web: 'Thiết Kế Website Theo Yêu Cầu',
+        data: 'Thiết Kế Website Theo Yêu Cầu',
         custom: 'Phần Mềm / Ý Tưởng Riêng'
       },
       formPlatLabel: '2. Nền tảng mong muốn',
@@ -300,9 +306,9 @@
       pageTitle: 'Van Tien Khanh — Custom Tool & Bot Developer | Personal Space',
       metaDesc: 'Van Tien Khanh — Bespoke Automation Tools, Telegram/Discord Bots & API Integration tailored to your workflow (EN · VI · ZH).',
 
-      brandRole: 'Creator · Tool & Bot Dev',
+      brandRole: 'Tool · Bot · Web Studio',
       navIntro: 'Overview',
-      navServices: 'Tools & Bots',
+      navServices: 'Tools · Bots · Web',
       navStudio: 'Live Demo & Quote',
       navVibe: 'Personal Vibe',
       navConnect: 'Connect & Pay',
@@ -312,16 +318,16 @@
       musicOff: 'OFF',
       themeTooltip: 'Toggle Light / Dark Theme',
 
-      heroAvail: 'Open for Commissions · Custom Tool & Bot Development',
+      heroAvail: 'Open for Commissions · Custom Tools, Bots & Websites',
       heroGreeting: "Hello, I'm",
       heroName: 'Van Tien Khanh',
       heroRoles: [
         'Bespoke Automation Tools Built on Demand',
         'Telegram · Discord · Multi-Platform Bots',
-        'API Integration · Web Scraping · AI Agents',
+        'Custom Website Design · Modern Web Experiences',
         'Workflow Engineering · Save 90% Manual Effort'
       ],
-      heroBio: 'I design and engineer high-speed <strong>custom automation tools</strong>, <strong>intelligent bots</strong>, and bespoke software tailored 100% to your workflow — alongside a cozy personal corner for music and meaningful connections.',
+      heroBio: 'I design and engineer high-speed <strong>custom automation tools</strong>, <strong>intelligent bots</strong>, and <strong>bespoke websites</strong> tailored 100% to your needs — alongside a cozy personal corner for music and meaningful connections.',
       vibeTag1: '1-on-1 Custom Build',
       vibeTag2: 'Automation & APIs',
       vibeTag3: 'EN · VI · 中文 Support',
@@ -353,14 +359,14 @@
         'Discord Automation Bots',
         'Browser & Web Automation',
         'Multi-Threaded Proxy Engines',
-        'Data Scraping to Excel / Sheets',
-        'Payment & Webhook Integrations',
+        'Custom Website & Landing Page Design',
+        'USDT · VietQR & Webhook Integrations',
         'AI Agents (GPT · Claude · Gemini)',
         'Custom Windows GUI Software'
       ],
 
-      srvBadge: 'Bespoke Engineering Services',
-      srvHeading: 'Custom Tools &amp; Bots <span>built around your exact needs.</span>',
+      srvBadge: 'Bespoke Design & Engineering',
+      srvHeading: 'Custom Tools, Bots &amp; Websites <span>built around your exact needs.</span>',
       srvSub: 'Turn repetitive manual tasks into fast, one-click automated systems — cleanly engineered, private, and effortless to operate even with zero coding background.',
 
       srv1Tag: 'Most Popular',
@@ -381,14 +387,14 @@
       srv2Feat4: 'Clean, intuitive Desktop/Web UI — launch everything with a single click',
       srv2Btn: 'Order an Automation Tool',
 
-      srv3Tag: 'Precision Data',
-      srv3Title: 'Data Scrapers, Checkers &amp; API Pipelines',
-      srv3Desc: 'Extract structured data at scale and synchronize workflows seamlessly across all platforms and databases you use.',
-      srv3Feat1: 'Real-time product, pricing & lead scraping straight to Excel / Google Sheets',
-      srv3Feat2: 'High-speed batch data filtering, validation & status monitoring tools',
-      srv3Feat3: 'REST API & Webhook bridges connecting Websites, CRMs, and Telegram',
-      srv3Feat4: 'Resilient anti-block handling for rock-solid, uninterrupted operation',
-      srv3Btn: 'Order Data / API Tool',
+      srv3Tag: 'Bespoke Design',
+      srv3Title: 'Custom Website Design &amp; Development',
+      srv3Desc: 'Design and build sleek personal portfolios, high-converting landing pages, and automated digital storefronts tailored to your brand.',
+      srv3Feat1: 'Luxury personal bio sites, portfolios & bespoke brand landing pages',
+      srv3Feat2: 'Automated service & digital shop websites with USDT / QR payment hooks',
+      srv3Feat3: 'Ultra-fast loading, SEO-ready architecture, flawless on Mobile & Desktop',
+      srv3Feat4: 'Trilingual support (EN · VI · ZH), easy admin dashboard & custom domain setup',
+      srv3Btn: 'Order a Custom Website',
 
       srv4Tag: '1-on-1 Bespoke',
       srv4Title: 'Tailor-Made Software &amp; Internal Utilities',
@@ -411,6 +417,11 @@
       wfStep4Num: 'STEP 04',
       wfStep4Title: 'Handover & Support',
       wfStep4Desc: 'Full delivery with clear documentation, setup assistance, and responsive 1-on-1 warranty support.',
+      featuredRibbon: 'FLAGSHIP SERVICE',
+      ctaBannerTag: 'DIRECT 1-ON-1 CONSULTATION',
+      ctaBannerTitle: 'Have a custom <span>Tool, Bot, or Website</span> idea in mind?',
+      ctaBannerSub: 'Message me directly on Telegram for a free technical walkthrough and a clear, fast quote tailored to your budget.',
+      ctaBannerBtn: 'Chat Now on Telegram',
 
       studioBadge: 'Interactive Preview & Instant Brief',
       studioHeading: 'Watch it in action &amp; <span>request yours in 30 seconds.</span>',
@@ -431,7 +442,8 @@
       formTypes: {
         bot: 'Telegram / Discord Bot',
         auto: 'Automation Tool (Web/PC)',
-        data: 'Data Scraper / API Sync',
+        web: 'Custom Website Design & Development',
+        data: 'Custom Website Design & Development',
         custom: 'Custom Software / Other'
       },
       formPlatLabel: '2. Preferred Platform',
@@ -573,9 +585,9 @@
       pageTitle: 'Văn Tiến Khánh — 定制自动化工具与机器人开发 | 个人主页',
       metaDesc: 'Văn Tiến Khánh — 承接专属自动化脚本工具、Telegram/Discord 机器人、数据采集与 API 接口定制开发（支持中文 · 越语 · 英语沟通）。',
 
-      brandRole: '独立开发者 · 工具与机器人定制',
+      brandRole: '工具 · 机器人 · 网站定制',
       navIntro: '个人主页',
-      navServices: '工具与机器人',
+      navServices: '工具 · 机器人 · 网站',
       navStudio: '在线演示与定制',
       navVibe: '生活日常',
       navConnect: '联系与收款',
@@ -585,16 +597,16 @@
       musicOff: '已暂停',
       themeTooltip: '切换深色 / 浅色模式',
 
-      heroAvail: '正在承接新项目 · 按需定制专属工具与机器人',
+      heroAvail: '正在承接新项目 · 按需定制工具、机器人与专属网站',
       heroGreeting: '你好，我是',
       heroName: 'Văn Tiến Khánh',
       heroRoles: [
         '按需定制高效自动化工具与桌面软件',
         'Telegram · Discord · 多平台智能机器人开发',
-        'API 接口对接 · 数据采集爬虫 · AI 智能体',
+        '按需定制高端网站 · 品牌主页与在线业务系统',
         '多线程高并发优化 · 节省 90% 重复人工操作'
       ],
-      heroBio: '专注于为客户量身开发 <strong>自动化脚本工具</strong>、<strong>多平台智能机器人 (Bot)</strong> 与专属效率软件，100% 贴合您的业务流程；同时这里也是我分享音乐与结交朋友的个人空间。',
+      heroBio: '专注于为客户量身开发 <strong>自动化脚本工具</strong>、<strong>智能机器人 (Bot)</strong> 与 <strong>定制专属网站</strong>，100% 贴合您的业务需求；同时这里也是我分享音乐与结交朋友的个人空间。',
       vibeTag1: '1对1 按需定制',
       vibeTag2: '自动化与 API 对接',
       vibeTag3: '支持中文 · 越 · 英沟通',
@@ -626,14 +638,14 @@
         'Discord 社区与自动化机器人',
         '浏览器自动化与指纹环境控制',
         '多线程高并发与代理池管理',
-        '数据采集爬虫与导出 Excel / 表格',
-        '自动收款回调与 Webhook 对接',
+        '按需定制高端网站与品牌落地页',
+        'USDT · 银行二维码与 Webhook 自动回调',
         'AI 大模型客服接入 (GPT · Claude · Gemini)',
         'Windows 可视化桌面工具定制'
       ],
 
-      srvBadge: '专属软件与自动化定制服务',
-      srvHeading: '按需定制 <span>最适合您业务的 Tool 与 Bot。</span>',
+      srvBadge: '专属工具 · 机器人 · 网站定制服务',
+      srvHeading: '按需定制 <span>最适合您业务的 Tool、Bot 与网站。</span>',
       srvSub: '将繁琐重复的人工操作转化为一键运行的自动化程序——架构清晰、安全私密、运行高速，无需懂代码也能轻松上手使用。',
 
       srv1Tag: '最受欢迎',
@@ -654,14 +666,14 @@
       srv2Feat4: '配备直观的中 / 英 / 越可视化界面，小白也能一键启动运行',
       srv2Btn: '定制自动化工具',
 
-      srv3Tag: '精准数据',
-      srv3Title: '数据采集爬虫 · 批量检测 · API 对接',
-      srv3Desc: '高效精准地抓取目标数据，并打通您现有的网站、表格、数据库与第三方平台接口。',
-      srv3Feat1: '电商商品、实时价格、行业数据采集并自动导出 Excel / Google 表格',
-      srv3Feat2: '大批量数据高速筛选、状态存活检测与去重清洗工具',
-      srv3Feat3: 'REST API 与 Webhook 接口开发，实现网站、后台与 Telegram 实时同步',
-      srv3Feat4: '内置智能防封与异常重试机制，长期稳定运行易维护',
-      srv3Btn: '定制采集 / 接口工具',
+      srv3Tag: '高端视觉定制',
+      srv3Title: '按需定制网站设计与开发',
+      srv3Desc: '量身打造高颜值个人主页、品牌展示落地页与自动化在线业务网站，兼顾极致加载速度与手机/电脑全端适配。',
+      srv3Feat1: '高端个人名片主页 (Portfolio)、工作室官网与高转化产品落地页',
+      srv3Feat2: '在线业务与自助服务网站，支持接入 USDT / 银行二维码自动收款',
+      srv3Feat3: '极速加载体验、SEO 友好架构，完美适配手机端与电脑端屏幕',
+      srv3Feat4: '支持中 · 越 · 英多语言切换、便捷后台管理并协助绑定独立域名',
+      srv3Btn: '定制专属网站',
 
       srv4Tag: '1对1 私密定制',
       srv4Title: '专属内部软件与个性化需求开发',
@@ -684,6 +696,11 @@
       wfStep4Num: '第 04 步',
       wfStep4Title: '完整交付与售后',
       wfStep4Desc: '交付成品与清晰使用指南，提供贴心的一对一技术售后与维护保障。',
+      featuredRibbon: '王牌热门定制',
+      ctaBannerTag: '1对1 免费方案评估与报价',
+      ctaBannerTitle: '有专属的 <span>工具、机器人或网站</span> 定制想法？',
+      ctaBannerSub: '欢迎直接通过 Telegram 私信沟通需求，免费为您提供最优技术实现方案与透明报价。',
+      ctaBannerBtn: '立即通过 Telegram 咨询',
 
       studioBadge: '在线交互演示 & 快速提交需求',
       studioHeading: '直观体验运行效果，<span>30 秒快速发起定制咨询。</span>',
@@ -704,7 +721,8 @@
       formTypes: {
         bot: 'Telegram / Discord 机器人',
         auto: '自动化工具 (网页 / 电脑端)',
-        data: '数据采集爬虫 / API 对接',
+        web: '按需定制网站设计与开发',
+        data: '按需定制网站设计与开发',
         custom: '专属定制软件 / 其他需求'
       },
       formPlatLabel: '2. 期望运行环境',

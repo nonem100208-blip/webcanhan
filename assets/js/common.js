@@ -55,10 +55,11 @@ const DEFAULT_MUSIC = [
 
 const LEGACY_BIOS = [
     "Một góc nhỏ lưu giữ âm nhạc hay nghe, năng lượng tích cực mỗi ngày và nơi để bạn bè kết nối nhanh với mình.",
+    "Mình chuyên thiết kế & lập trình các loại <strong>Tool tự động hóa</strong>, <strong>Bot thông minh</strong> và công cụ phần mềm may đo theo đúng nhu cầu riêng của bạn — đồng thời đây cũng là góc nhỏ lưu giữ âm nhạc và kết nối bạn bè.",
     ""
 ];
 
-const DEFAULT_BIO_VI = "Mình chuyên thiết kế & lập trình các loại <strong>Tool tự động hóa</strong>, <strong>Bot thông minh</strong> và công cụ phần mềm may đo theo đúng nhu cầu riêng của bạn — đồng thời đây cũng là góc nhỏ lưu giữ âm nhạc và kết nối bạn bè.";
+const DEFAULT_BIO_VI = "Mình chuyên thiết kế & lập trình <strong>Tool tự động hóa</strong>, <strong>Bot thông minh</strong> và <strong>Website theo yêu cầu</strong> bám sát đúng nhu cầu riêng của bạn — đồng thời đây cũng là góc nhỏ lưu giữ âm nhạc và kết nối bạn bè.";
 
 if (isOldOwner) {
     localStorage.clear();
